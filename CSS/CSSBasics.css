@@ -1,0 +1,46 @@
+*{
+    color: gold !important;
+}
+/* h3{
+    color: greenyellow;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+}
+h2{
+    color: coral;
+    background-color: darkcyan;
+}
+.c1{
+    background-color: deepskyblue;
+    color: white;
+}
+#op1{
+    background-color: coral;
+}
+#op2{
+    background-color: rgb(55, 45, 197);
+}
+#op3{
+    background-color: rgb(55, 168, 38);
+}
+a[href="https://ums.lpu.in"]{
+    color: cyan;
+}
+a:hover{
+    color: red;
+}
+/* div p{
+    color: red; // all in div color will change
+} */
+/* div > p{
+    color: darkorange; // all inside div color chnage
+} */
+/* div + p{
+    color: red; // after div only one
+} */
+/* div ~ p{
+    color: red; // after div all 
+} */
+/* p:last-of-type{
+    background-color: blue;
+} */ 

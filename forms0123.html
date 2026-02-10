@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>HTML-Forms</title>
+</head>
+<body>
+    <h1>HTML forms</h1>
+    <form action="" method="get" oninput="result.value = Number(a.value) + Number(b.value)">
+        <label for="uname">Enter UserName:-</label>
+        <input type="text" id="uname" name="username" placeholder="username">
+        <br>
+        <br>
+        <label for="password">Enter password:-</label>
+        <input type="password" id="password" name="pass" autofocus>
+        <br>
+        <br>
+        <label for="Email">Enter Email:-</label>
+        <input type="email" id="Email" name="em" required>
+        <br>
+        <br>
+        Choose the program
+        <br>
+        <input type="radio" id="rd" name="program" value="BTECH">
+        <label for="rd">Btech CSE</label>
+        <input type="radio" id="rb" name="program" value="BCA">
+        <label for="rb">BCA</label>
+        <input type="radio" id="rc" name="program" value="BSC">
+        <label for="rc">Bsc</label>
+        <input type="checkbox" id="reading" name="reading">
+        <label for="reading">Reading</label>
+        <input type="checkbox" id="cooking" name="cooking">
+        <label for="cooking">Cooking</label>
+        <br>
+        <input list="program">
+        <datalist value="program">
+            <option>Btech CSE</option>
+            <option>BCA</option>
+            <option>BSC</option>
+        </datalist>
+        <p>Addition of two numbers</p>
+        <input type="number" name="a" id="a" value="0">
+        +
+        <input type="number" name="b" id="b" value="0">
+        =
+        <output name="result"></output>
+        <label for="review">Write Review</label><br>
+        <textarea name="review" id="review" rows="7" cols="40">Good review</textarea>
+        <br>
+        <input type="date" name="datafield" id="datafield"><br>
+        <input type="time" name="timefield" id="timefield"><br>
+        <input type="color" name="colorfield" id="colorfield"><br>
+        <input type="range" name="rangefield" id="rangefield"><br>
+        <input type="tel" name="telfield" id="telfield"><br>
+        <input type="search" name="searchfield" id="searchfield"><br>
+        <input type="url" name="urlfield" id="urlfield">
+        <input type="number" name="numfield" id="numfield" min="3" max="20" step="4">
+        <select name="state" id="state" size="2" multiple>
+            <option value="punjab" selected>Punjab</option>
+            <option value="himachal">Himachal Presdesh</option>
+            <option value="haryana">Haryana</option>
+        </select><br>
+        <label for="file">Choose File</label><br>
+        <input type="file" id="file" name="file" accept="application/pdf"><br>
+        <input type="submit" name="submit" id="submit">
+        <input type="reset" name="reset" id="reset"><br>
+        <input type="image" name="imagebut" id="imagebut" src="Screenshot 2026-01-27 103749.png" height="100" width="100">
+        
+ 
+    </form>
+</body>
+</html>

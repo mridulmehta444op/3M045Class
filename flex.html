@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display flex</title>
+    <style>
+        .container{
+            background-color: yellow;
+            border: 2px solid black;
+            height: 700px;
+            width: 700px;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            min-height: 100px;
+            flex-direction: row-reverse;
+            flex-wrap: wrap;
+            /* column-gap: 250px;
+            row-gap: 500px; */
+        }
+        
+        .item{
+            background-color: red;
+            border: 2px solid black;
+            height: 100px;
+            width: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #id1{
+            flex-shrink: 0;
+        }
+        /* #id4{
+            flex-shrink: 0;
+        } */
+        @media(max-width: 200px){
+                .container{
+                    background-color: black;
+                    flex-wrap: nowrap;
+                }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item" id="id1">1
+        </div>
+        <div class="item">2</div>
+        <div class="item" id="id3">3</div>
+        <div class="item" id="id4">ghh</div>
+        <div class="item">gcg</div>
+        <div class="item">hgg</div>
+        <div class="item">gcgh</div>
+        <div class="item">hg</div>
+        <div class="item">ghh</div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Positioning</title>
+    <style>
+        #rel{
+            border: 2px solid red;
+            height: 300px;
+            width: 300px;
+            position: relative;
+        }
+        #abs:hover{
+            position: absolute;
+            bottom: 20px;
+            right: 50px;
+        }
+        #abs1:hover{
+            position:  absolute;
+            top: 20px;
+            right: 10px;
+            
+        }
+        #div1{
+            background-color: aqua;
+            height: 100vh;
+            width: 100%;
+        }
+        #div2{
+            background-color: orange;
+            height: 100vh;
+            width: 100%;
+        }
+        #div3{
+            background-color: chocolate;
+            height: 50vh;
+            width: 100%;
+            /* position: fixed; */
+            position: sticky;
+            top: 10px;
+        }
+        #div4{
+            background-color: yellow;
+            height: 100vh;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <!-- <div id="rel">
+        <div id="abs">
+            absolute
+            <div id="abs1">absolute</div>
+        </div>
+    </div> -->
+    <div id="div1">Element 1</div>
+    <div id="div2">Element 2</div>
+    <div id="div3">Element 3</div>
+    <div id="div4">Element 4</div>
+</body>
+</html>

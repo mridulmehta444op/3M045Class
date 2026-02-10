@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ex-1</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .bar {
+            border: 2px solid black;
+            background-color: aqua;
+            padding: 15px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+        }
+
+        ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        li a {
+            text-decoration: none;
+            padding: 8px 15px;
+            border: 2px solid black;
+            background-color: yellow;
+            color: black;
+        }
+
+        .back {
+            background-color: yellow;
+            border: 2px solid black;
+            display: grid;
+            grid-template-columns: 1fr 1fr auto;
+            gap: 10px;
+
+        }
+
+        .img {
+            background-color: orange;
+            border: 2px solid black;
+            padding: 10px;
+            margin: 5px;
+            text-align: center;
+
+        }
+
+        img {
+            height: 500px;
+            width: 500px;
+        }
+
+        video {
+            height: 500px;
+            width: 500px;
+        }
+
+        footer {
+            background-color: coral;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="bar">
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="back">
+        <div class="img"><img src="Screenshot 2026-01-23 144916.png" alt=""></div>
+        <div class="img"><img src="Screenshot 2026-01-23 144916.png" alt=""></div>
+        <div class="img"><img src="Screenshot 2026-01-23 144916.png" alt=""></div>
+        <div class="img"><video src="file_example_MP4_480_1_5MG.mp4" controls></video></div>
+        <div class="img">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium voluptate quibusdam fugiat nihil.
+                Quisquam ipsa praesentium animi ab recusandae non, perferendis error incidunt quo quod placeat. Laborum
+                unde dolor eveniet quae, autem soluta repudiandae quidem quas velit iure ipsam eos molestiae fuga
+                facere! Sint sunt optio doloribus atque nobis itaque asperiores blanditiis cum culpa impedit vitae odio
+                excepturi fuga deserunt dicta unde reiciendis maiores qui, mollitia temporibus natus quas dolor
+                aspernatur quos! Deserunt nam, culpa dolor repudiandae aut ab atque, autem cupiditate provident
+                veritatis nisi, eveniet eum maiores blanditiis nostrum assumenda dolorem rerum eligendi soluta unde
+                sapiente ipsa! Eligendi, exercitationem!</p>
+        </div>
+    </div>
+    <footer>
+        &copy; all rights reserved
+    </footer>
+</body>
+
+</html>
